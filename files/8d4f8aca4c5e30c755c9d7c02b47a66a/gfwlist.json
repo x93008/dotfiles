@@ -5804,6 +5804,7 @@
         "packages.clickhouse.com",
         "gitlab.archlinux.org",
         "aomedia.googlesource.com",
+        "sentry.bytello.com",
         "chromium.googlesource.com"
       ],
       "ip_cidr": [
