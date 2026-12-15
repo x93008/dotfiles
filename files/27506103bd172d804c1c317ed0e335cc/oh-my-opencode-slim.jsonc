@@ -17,7 +17,7 @@
         },
 
         "oracle": {
-          "model": "junhua/gpt-6-astra",
+          "model": "junhua/gpt-6.3-astra",
           "variant": "high",
           "skills": ["simplify"],
           "mcps": []
@@ -169,7 +169,7 @@
     "presets": {
       "balanced": {
         "architect": {
-          "model": "junhua/gpt-6-astra",
+          "model": "junhua/gpt-6.3-astra",
           "variant": "high",
           "prompt": "重点评估架构边界、长期维护成本和迁移风险。"
         },

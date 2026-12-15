@@ -60,8 +60,8 @@
             }
           ]
         },
-        "gpt-6-astra": {
-          "name": "GPT-6 Astra",
+        "gpt-6.3-astra": {
+          "name": "GPT-6.3 Astra",
           "limit": {
             "context": 500000,
             "output": 128000
@@ -340,8 +340,8 @@
             }
           ]
         },
-        "gpt-6-astra": {
-          "name": "GPT-6 Astra",
+        "gpt-6.3-astra": {
+          "name": "GPT-6.3 Astra",
           "limit": {
             "context": 500000,
             "output": 128000
