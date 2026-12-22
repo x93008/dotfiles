@@ -5856,7 +5856,8 @@
         "mirror.cs.odu.edu",
         "arch.hugeblank.dev",
         "mirror.lug.umbc.edu",
-        "mirror.spicernetworks.net"
+        "mirror.spicernetworks.net",
+        "geo.mirror.pkgbuild.com"
       ],
       "ip_cidr": [
         "14.102.250.18/32",
