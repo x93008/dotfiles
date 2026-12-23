@@ -106,6 +106,13 @@ dotfiles:
   8d4f8aca4c5e30c755c9d7c02b47a66a/gfwlist.json:
     linux:
       path: ~/.local/share/sing-box/rule-set/gfwlist.json
+  a4758d4b39b833d5a041a40e6f664cad/SKILL.md:
+    darwin:
+      path: ~/.agents/skills/remote-build-env/SKILL.md
+    linux:
+      path: ~/.agents/skills/remote-build-env/SKILL.md
+    windows:
+      path: ~/.agents/skills/remote-build-env/SKILL.md
   d3af664e79e608989282aebdd2445220/sing-box.service:
     linux:
       path: ~/.config/systemd/user/sing-box.service
