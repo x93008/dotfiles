@@ -1,6 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "providers": {
+    "minimax-cn-coding-plan": {
+      "settings": {
+        "apiKey": "{file:~/.config/opencode/secrets/minimax}"
+      }
+    },
     "junhua": {
       "package": "aisdk:@ai-sdk/openai",
       "settings": {
@@ -262,19 +267,29 @@
           "name": "Codex Auto Review"
         },
         "gpt-image-2.5-sunburst": {
-          "name": "GPT Image 2.5 Sunburst"
+          "name": "GPT Image 2.5 Sunburst",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai/images"
         },
         "gpt-image-2.5-flare": {
-          "name": "GPT Image 2.5 Flare"
+          "name": "GPT Image 2.5 Flare",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai/images"
         },
         "gpt-image-2": {
-          "name": "GPT Image 2"
+          "name": "GPT Image 2",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai/images"
         },
         "gpt-image-1.5": {
-          "name": "GPT Image 1.5"
+          "name": "GPT Image 1.5",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai/images"
         },
         "gpt-image-1": {
-          "name": "GPT Image 1"
+          "name": "GPT Image 1",
+          "type": "image",
+          "package": "@opencode/ai/providers/openai/images"
         }
       }
     },
@@ -589,6 +604,11 @@
         },
         "disabled": true
       }
+    }
+  },
+  "experimental": {
+    "image_generate": {
+      "model": "junhua/gpt-image-2"
     }
   },
   "plugins": [

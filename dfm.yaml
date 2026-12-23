@@ -30,6 +30,13 @@ dotfiles:
       path: ~/.config/opencode/opencode.jsonc
     windows:
       path: ~/.config/opencode/opencode.jsonc
+  27506103bd172d804c1c317ed0e335cc/secrets:
+    darwin:
+      path: ~/.config/opencode/secrets
+    linux:
+      path: ~/.config/opencode/secrets
+    windows:
+      path: ~/.config/opencode/secrets
   352e94307be39438fc0a715fa2f7e830/config.xml:
     darwin:
       path: ~/.clickhouse-client/config.xml
