@@ -1,5 +1,5 @@
 {
-  "$schema": "https://unpkg.com/oh-my-opencode-slim@3.0.4/oh-my-opencode-slim.schema.json",
+  "$schema": "https://unpkg.com/oh-my-opencode-slim@3.0.10/oh-my-opencode-slim.schema.json",
 
   "preset": "balanced",
 
@@ -11,33 +11,17 @@
       "agents": {
         "orchestrator": {
           "model": "junhua/gpt-6.1-sol",
-          "variant": "medium-fast",
-          "skills": ["*"],
-          "mcps": ["*", "!context7"]
+          "variant": "medium-fast"
         },
 
         "oracle": {
           "model": "junhua/gpt-6.3-astra",
-          "variant": "high",
-          "skills": ["simplify"],
-          "mcps": []
-        },
-
-        "librarian": {
-          "model": "junhua/gpt-6-luna",
-          "variant": "low-fast",
-          "skills": [],
-          "mcps": ["context7", "gh_grep"],
-          "permission": {
-            "websearch": "allow"
-          }
+          "variant": "high"
         },
 
         "explorer": {
           "model": "junhua/gpt-6-luna",
-          "variant": "low",
-          "skills": [],
-          "mcps": []
+          "variant": "low"
         },
 
         "designer": {
@@ -50,9 +34,7 @@
               "id": "kimi-code-plan-cn/k3-256k",
               "variant": "high"
             }
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         },
 
         "observer": {
@@ -62,9 +44,7 @@
               "variant": "medium"
             },
             "kimi-code-plan-cn/k3-256k"
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         },
 
         "fixer": {
@@ -77,16 +57,12 @@
               "id": "junhua/gpt-6.1-sol",
               "variant": "high"
             }
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         },
 
         "council": {
           "model": "junhua/gpt-6.1-sol",
-          "variant": "high",
-          "skills": [],
-          "mcps": []
+          "variant": "high"
         }
       }
     },
@@ -94,9 +70,7 @@
     "fast": {
       "agents": {
         "orchestrator": {
-          "model": "kimi-code-plan-cn/kimi-for-coding-highspeed",
-          "skills": ["*"],
-          "mcps": ["*", "!context7"]
+          "model": "kimi-code-plan-cn/kimi-for-coding-highspeed"
         },
 
         "oracle": {
@@ -104,42 +78,22 @@
             "kimi-code-plan-cn/k3",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
-          ],
-          "skills": ["simplify"],
-          "mcps": []
-        },
-
-        "librarian": {
-          "model": [
-            "cch/deepseek-flash",
-            "leytouDeepSeek/deepseek-flash"
-          ],
-          "skills": [],
-          "mcps": ["context7", "gh_grep"],
-          "permission": {
-            "websearch": "allow"
-          }
+          ]
         },
 
         "explorer": {
           "model": [
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         },
 
         "designer": {
-          "model": "kimi-code-plan-cn/k3-256k",
-          "skills": [],
-          "mcps": []
+          "model": "kimi-code-plan-cn/k3-256k"
         },
 
         "observer": {
-          "model": "kimi-code-plan-cn/k3-256k",
-          "skills": [],
-          "mcps": []
+          "model": "kimi-code-plan-cn/k3-256k"
         },
 
         "fixer": {
@@ -147,18 +101,14 @@
             "kimi-code-plan-cn/kimi-for-coding-highspeed",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         },
 
         "council": {
           "model": [
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
-          ],
-          "skills": [],
-          "mcps": []
+          ]
         }
       }
     }
