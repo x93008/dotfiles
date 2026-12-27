@@ -300,11 +300,11 @@
       }
     },
     "cch": {
-      "env": ["LEYTOU_CCH_DEEPSEEK_KEY"],
       "package": "@opencode/ai/providers/openai-compatible",
       "name": "CCH",
       "settings": {
-        "baseURL": "{env:CCH_URL}/v1"
+        "baseURL": "{env:CCH_URL}/v1",
+        "apiKey": "{file:~/.config/opencode/secrets/cch}"
       },
       "models": {
         "CVTE-AUTO": {
