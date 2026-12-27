@@ -10,24 +10,24 @@
     "balanced": {
       "agents": {
         "orchestrator": {
-          "model": "junhua/gpt-6.1-sol",
+          "model": "sub2api/gpt-6.1-sol",
           "variant": "medium-fast"
         },
 
         "oracle": {
-          "model": "junhua/gpt-6.3-astra",
+          "model": "sub2api/gpt-6.3-astra",
           "variant": "high"
         },
 
         "explorer": {
-          "model": "junhua/gpt-6-luna",
+          "model": "sub2api/gpt-6-luna",
           "variant": "low"
         },
 
         "designer": {
           "model": [
             {
-              "id": "junhua/gpt-6-luna",
+              "id": "sub2api/gpt-6-luna",
               "variant": "medium"
             },
             {
@@ -40,7 +40,7 @@
         "observer": {
           "model": [
             {
-              "id": "junhua/gpt-6-luna",
+              "id": "sub2api/gpt-6-luna",
               "variant": "medium"
             },
             "kimi-code-plan-cn/k3-256k"
@@ -54,14 +54,14 @@
               "variant": "high"
             },
             {
-              "id": "junhua/gpt-6.1-sol",
+              "id": "sub2api/gpt-6.1-sol",
               "variant": "high"
             }
           ]
         },
 
         "council": {
-          "model": "junhua/gpt-6.1-sol",
+          "model": "sub2api/gpt-6.1-sol",
           "variant": "high"
         }
       }
@@ -75,6 +75,7 @@
 
         "oracle": {
           "model": [
+            "opencode-go/deepseek-v4.1-flash",
             "kimi-code-plan-cn/k3",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
@@ -83,6 +84,7 @@
 
         "explorer": {
           "model": [
+            "opencode-go/deepseek-v4.1-flash",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
           ]
@@ -98,6 +100,7 @@
 
         "fixer": {
           "model": [
+            "opencode-go/deepseek-v4.1-flash",
             "kimi-code-plan-cn/kimi-for-coding-highspeed",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
@@ -106,6 +109,7 @@
 
         "council": {
           "model": [
+            "opencode-go/deepseek-v4.1-flash",
             "cch/deepseek-flash",
             "leytouDeepSeek/deepseek-flash"
           ]
@@ -119,12 +123,12 @@
     "presets": {
       "balanced": {
         "architect": {
-          "model": "junhua/gpt-6.3-astra",
+          "model": "sub2api/gpt-6.3-astra",
           "variant": "high",
           "prompt": "重点评估架构边界、长期维护成本和迁移风险。"
         },
         "critic": {
-          "model": "junhua/gpt-6-luna",
+          "model": "sub2api/gpt-6-luna",
           "variant": "high",
           "prompt": "重点寻找错误、遗漏、边界条件和失败模式。"
         }
