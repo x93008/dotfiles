@@ -1,4 +1,18 @@
 dotfiles:
+  03fed44ad794f4ce709268d430233701/identity:
+    darwin:
+      path: ~/.config/git/identity
+    linux:
+      path: ~/.config/git/identity
+    windows:
+      path: ~/.config/git/identity
+  03fed44ad794f4ce709268d430233701/shared.conf:
+    darwin:
+      path: ~/.config/git/shared.conf
+    linux:
+      path: ~/.config/git/shared.conf
+    windows:
+      path: ~/.config/git/shared.conf
   081d89fbe425cdeb496d5bd18b993217/figma-api:
     darwin:
       path: ~/.local/bin/figma-api
