@@ -1,6 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "providers": {
+    "zhipuai-coding-plan": {
+      "settings": {
+        "apiKey": "{file:~/.config/opencode/secrets/glm}"
+      }
+    },
     "kimi-code-plan-cn": {
       "settings": {
         "apiKey": "{file:~/.config/opencode/secrets/kimi}"
